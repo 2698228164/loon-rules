@@ -1,0 +1,4 @@
+# byd check-in / mobile OA direct rules
+# Domains observed in Loon request records (2026-12-31): moa.byd.com.cn, anxin-cdn.byd.com
+DOMAIN-SUFFIX,byd.com.cn
+DOMAIN-SUFFIX,byd.com

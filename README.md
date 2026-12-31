@@ -1,15 +1,15 @@
 # loon-rules
 
-自用 Loon 分流规则集。
+Loon routing rulesets.
 
-## BYD.lsr
+## byd.lsr
 
-比亚迪打卡 / 移动 OA 相关域名，订阅后策略设为 DIRECT（直连）。
+byd check-in / mobile OA domains. Set the policy to DIRECT when subscribing.
 
-订阅地址：
+Subscription URL:
 
 ```
-https://raw.githubusercontent.com/2698228164/loon-rules/main/BYD.lsr
+https://raw.githubusercontent.com/2698228164/loon-rules/main/byd.lsr
 ```
 
-在 Loon 的「远程规则」中添加以上地址，策略选择 DIRECT。
+Add the URL under Loon remote rules and select DIRECT as the policy.
