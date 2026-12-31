@@ -1,0 +1,4 @@
+# BYD 打卡 / 移动 OA 直连规则
+# 域名来自 Loon 请求记录实测（2026-12-31）：moa.byd.com.cn、anxin-cdn.byd.com
+DOMAIN-SUFFIX,byd.com.cn
+DOMAIN-SUFFIX,byd.com
